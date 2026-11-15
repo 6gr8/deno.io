@@ -1,14 +1,14 @@
 Package: com.den.igformat
-Version: 2.7.0
+Version: 2.8.0
 Architecture: iphoneos-arm64
 Maintainer: DeNsor
 Installed-Size: 168
 Depends: mobilesubstrate
-Filename: ./files/IGFormatV2.7.0.deb
-Size: 616310
-MD5sum: 5d353efb6959d9d7bce5196eb67f0ca3
-SHA1: 557fe817a0c162a28166e94cd6c2efd96abed644
-SHA256: fc42bbd33c3568b62fabff47355520f5f1cd47b22f127bf96463cb5190d6b151
+Filename: ./files/IGFormatV2.8.0.deb
+Size: 649068
+MD5sum: 1166730d4df0d1ca5c3d3f3ad633a3eb
+SHA1: b1653a5566f534f7521fc6099fe23fb254e7c6e9
+SHA256: 4c78f11ffa3b146c27bbb60e31440f8718929f10d688d4d192ac1d1edd0051f2
 Section: Tweaks
 Description: Make Instagram Better!
 SileoDepiction: https://raw.githubusercontent.com/6gr8/IGFormat/main/format.json
